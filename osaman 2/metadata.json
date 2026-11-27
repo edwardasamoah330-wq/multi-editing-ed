@@ -1,0 +1,8 @@
+{
+  "name": "KinoFrame",
+  "description": "AI photo-to-video studio for PC and Android with 1s to 60s video rendering, cinematic effects, and built-in AI photo generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
